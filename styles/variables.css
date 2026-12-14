@@ -1,0 +1,38 @@
+:root {
+  --font-family-primary: "Inter", Arial, sans-serif;
+  --font-family-accent: "PressStart2P", fantasy;
+  --font-weight-text: 400;
+  --font-weight-title: 700;
+
+  --accent-color: #000;
+  --animation-fill-color: #f00;
+  --contour-color: #000;
+  --text-stroke-color: #fff;
+  --button-text-color: #fff;
+  --button-background-color: #fff;
+  --page-background-color: #e7e7e7;
+  --grid-line-color: #d3d3d3;
+
+  --page-content-width: clamp(320px, 100%, 700px);
+  --page-background-image:
+    repeating-linear-gradient(
+      to right,
+      var(--grid-line-color) 0,
+      var(--grid-line-color) 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      var(--grid-line-color) 0,
+      var(--grid-line-color) 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+    linear-gradient(
+      to bottom,
+      #e7e7e7 0%,
+      #e7e7e7 0.01%,
+      #1a1a1a 100%
+    );
+}
