@@ -25,3 +25,7 @@
 - `images/` — иллюстрация и фавиконки.
 - `svg/sprite.svg` — SVG-символ дискеты.
 - `scripts/` — обработчики лайков и модального окна.
+
+## Ссылка на GitHub
+
+https://bogdangusev-pavv.github.io/zakrivayuschiy-teg-ad-main/
